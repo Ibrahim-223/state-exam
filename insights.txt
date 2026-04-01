@@ -1,0 +1,40 @@
+📊 Key Insights (Student Performance Dataset)
+🔹 1. Study Hours Impact
+
+Students who study more hours tend to score higher marks in all subjects.
+There is a strong positive relationship between Hours_Studied and scores.
+
+🔹 2. Subject Correlation
+
+Math, Science, and English scores are positively correlated.
+This means students who perform well in one subject usually perform well in others.
+
+🔹 3. Pass/Fail Pattern
+
+Most students who scored above average marks are in the Pass category (1).
+Students with low scores are mostly in the Fail category (0).
+
+🔹 4. Score Distribution
+
+Most students have scores around the middle range (40–80).
+Very few students have extremely low or extremely high marks.
+
+🔹 5. Age Factor
+
+Age does not have a strong impact on performance.
+Students of different ages show similar score patterns.
+
+🔹 6. Consistency in Performance
+
+Students who study regularly (moderate hours) show consistent performance.
+Very low study hours lead to poor results.
+
+🔹 7. High Risk Group
+
+Students who study less than 3–4 hours have a higher chance of failing.
+They need more focus and improvement.
+
+🔹 8. Overall Conclusion Insight
+
+Study habits are the most important factor affecting student performance.
+Improving study hours can significantly increase the chances of passing.
